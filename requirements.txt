@@ -2,6 +2,6 @@ jsonschema>=4.26.0
 pytest>=8.0
 PyGithub>=2.3
 requests>=2.34.2
-python-gitlab>=4.0
+python-gitlab>=9.0.1
 PyYAML>=6.0
 ag2>=0.4.0.3
